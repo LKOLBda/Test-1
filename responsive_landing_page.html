@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Deine Webseite — Modernes One‑Page Template</title>
+  <meta name="description" content="Modernes, responsives One‑Page-Template — anpassbar für kleine Unternehmen, Portfolio oder Produktseiten." />
+  <!-- Tailwind via CDN (für Entwicklung/Prototyping). Für Produktion: Tailwind lokal bauen. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Kleine, zusätzliche Stile */
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="antialiased text-slate-800 bg-slate-50">
+  <!-- NAV -->
+  <header class="bg-white/80 backdrop-blur sticky top-0 z-40 shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#home" class="text-xl font-semibold text-sky-600">DeinBrand</a>
+      <nav class="hidden md:flex gap-6 items-center text-sm">
+        <a href="#features" class="hover:text-sky-600">Features</a>
+        <a href="#about" class="hover:text-sky-600">Über uns</a>
+        <a href="#pricing" class="hover:text-sky-600">Preise</a>
+        <a href="#contact" class="text-white bg-sky-600 px-4 py-2 rounded-lg hover:opacity-95">Kontakt</a>
+      </nav>
+      <button id="mobileBtn" class="md:hidden p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden px-6 pb-4">
+      <a href="#features" class="block py-2">Features</a>
+      <a href="#about" class="block py-2">Über uns</a>
+      <a href="#pricing" class="block py-2">Preise</a>
+      <a href="#contact" class="block py-2 text-white bg-sky-600 px-3 py-2 rounded-lg">Kontakt</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="home">
+    <section class="max-w-6xl mx-auto px-6 py-20 grid gap-10 md:grid-cols-2 items-center">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Schöne, schnelle Websites — maßgeschneidert für dich.</h1>
+        <p class="mt-6 text-lg text-slate-600">Dieses Template ist ein schneller Startpunkt: responsiv, zugänglich und leicht anpassbar. Perfekt für Startups, Freelancer und kleine Unternehmen.</p>
+        <div class="mt-8 flex gap-4">
+          <a href="#contact" class="bg-sky-600 text-white px-5 py-3 rounded-lg shadow hover:opacity-95">Kontakt aufnehmen</a>
+          <a href="#features" class="px-5 py-3 rounded-lg border border-slate-200">Mehr erfahren</a>
+        </div>
+        <div class="mt-6 text-sm text-slate-500">Kostenloser Prototyp — Anpassung & Hosting optional.</div>
+      </div>
+      <div class="bg-gradient-to-br from-sky-50 to-white p-6 rounded-2xl shadow-lg">
+        <!-- Beispiel-Card -->
+        <div class="rounded-xl overflow-hidden bg-white">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Beispielbild" class="w-full h-56 object-cover" />
+          <div class="p-6">
+            <h3 class="font-semibold text-lg">Sofort einsetzbares Layout</h3>
+            <p class="mt-2 text-sm text-slate-500">Demo-Inhalt, den du durch eigene Bilder und Texte ersetzen kannst.</p>
+            <div class="mt-4 flex gap-2">
+              <span class="inline-block px-3 py-1 rounded-full text-xs bg-sky-100 text-sky-700">Responsive</span>
+              <span class="inline-block px-3 py-1 rounded-full text-xs bg-slate-100">Zugänglich</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="border-t border-slate-200">
+      <div class="max-w-6xl mx-auto px-6 py-16">
+        <h2 class="text-2xl font-bold">Was du bekommst</h2>
+        <p class="mt-2 text-slate-600">Ein solider Start mit klaren Komponenten — leicht erweiterbar.</p>
+        <div class="mt-8 grid gap-6 md:grid-cols-3">
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+            <h4 class="font-semibold">Schnelles Design</h4>
+            <p class="mt-2 text-sm text-slate-500">Optimiert für Ladezeit und Lesbarkeit.</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+            <h4 class="font-semibold">SEO-freundlich</h4>
+            <p class="mt-2 text-sm text-slate-500">Semantische Auszeichnung & Metadaten.</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+            <h4 class="font-semibold">Kontaktformular</h4>
+            <p class="mt-2 text-sm text-slate-500">Front-end Formular mit Validierung (Backend optional).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h3 class="text-2xl font-bold">Über uns</h3>
+          <p class="mt-4 text-slate-600">Wir bauen klar strukturierte Webseiten, die funktionieren. Dieses Template ist ein Ausgangspunkt — ich passe es gerne an dein CI, Inhalte und Ziele an.</p>
+          <ul class="mt-4 list-disc list-inside text-sm text-slate-600">
+            <li>Individuelles Design</li>
+            <li>Performance-Optimierung</li>
+            <li>Barrierefreiheit (WCAG‑bewusst)</li>
+          </ul>
+        </div>
+        <div>
+          <div class="grid grid-cols-2 gap-4">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop&s=placeholder" alt="Team" class="w-full h-36 object-cover rounded-lg" />
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800&auto=format&fit=crop&s=placeholder" alt="Arbeit" class="w-full h-36 object-cover rounded-lg" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="max-w-6xl mx-auto px-6 py-16">
+      <h3 class="text-2xl font-bold">Preise</h3>
+      <p class="mt-2 text-slate-600">Transparente Pakete — Beispielpreise</p>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <div class="p-6 bg-white rounded-xl shadow-sm">
+          <div class="text-sm text-slate-500">Starter</div>
+          <div class="mt-4 text-3xl font-bold">€299</div>
+          <p class="mt-2 text-sm text-slate-600">One-Page, Basisdesign, Kontaktformular.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow-sm border-2 border-sky-100">
+          <div class="text-sm text-slate-500">Business</div>
+          <div class="mt-4 text-3xl font-bold">€699</div>
+          <p class="mt-2 text-sm text-slate-600">Mehrseitig, CMS-Integration optional, SEO-Basics.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow-sm">
+          <div class="text-sm text-slate-500">Pro</div>
+          <div class="mt-4 text-3xl font-bold">€1299</div>
+          <p class="mt-2 text-sm text-slate-600">Individuelles Design, Performance- & Accessibility-Audit.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="bg-slate-50 border-t border-slate-200">
+      <div class="max-w-4xl mx-auto px-6 py-16">
+        <h3 class="text-2xl font-bold">Kontakt</h3>
+        <p class="mt-2 text-slate-600">Schreib mir — ich antworte in der Regel innerhalb von 24‑48 Stunden.</p>
+        <form id="contactForm" class="mt-6 grid gap-4">
+          <div class="grid md:grid-cols-2 gap-4">
+            <input required name="name" aria-label="Name" placeholder="Dein Name" class="p-3 rounded-lg border" />
+            <input required type="email" name="email" aria-label="E-Mail" placeholder="E-Mail" class="p-3 rounded-lg border" />
+          </div>
+          <input name="subject" placeholder="Betreff" class="p-3 rounded-lg border" />
+          <textarea required name="message" rows="6" placeholder="Deine Nachricht" class="p-3 rounded-lg border"></textarea>
+          <div class="flex items-center gap-4">
+            <button type="submit" class="bg-sky-600 text-white px-5 py-3 rounded-lg">Nachricht senden</button>
+            <div id="formStatus" class="text-sm text-slate-500">(Keine echte E‑Mail — Formular simuliert.)</div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-600">
+      <div>© <span id="year"></span> DeinBrand — Alle Rechte vorbehalten.</div>
+      <div class="flex gap-4">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Jahr automatisch
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu
+    const btn = document.getElementById('mobileBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+
+    // Einfaches Formular-Handling (Front-end simulation)
+    const form = document.getElementById('contactForm');
+    const status = document.getElementById('formStatus');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      // Validierung
+      if (!data.get('name') || !data.get('email') || !data.get('message')) {
+        status.textContent = 'Bitte fülle alle Pflichtfelder aus.';
+        return;
+      }
+      // Simulierter Versand
+      status.textContent = 'Sende...';
+      setTimeout(() => {
+        status.textContent = 'Danke! Deine Nachricht wurde (simuliert) gesendet.';
+        form.reset();
+      }, 900);
+    });
+  </script>
+
+</body>
+</html>
